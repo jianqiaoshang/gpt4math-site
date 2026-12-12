@@ -267,7 +267,19 @@
     ["2026-10-22", "undercurrents", false, "一项包含153名学生的实验发现，聊天式AI提高作业成绩，但没有带来可检测的考试提升；使用越多还与较低考试成绩相关。", "https://arxiv.org/abs/2610.31481"],
     ["2026-10-24", "norms-and-governance", false, "数学界建立oai-math-revised，共同检查和修订OpenAI数学手稿", "https://terrytao.wordpress.com/2026/10/24/oai-math-revised-a-community-hub-for-revising-openais-math-write-ups/"],
     ["2026-10-25", "norms-and-governance", true, "AGMAI反对AI公司预先指定数学家解释AI成果", "https://agmai.org/"],
-    ["2026-10-26", "human-ai-collaboration", true, "OpenAI发布三份重量级成果，包括局部平滑猜想的全维证明，证伪指数时间假设，证明杨–米尔斯理论与量子色动力学的数学存在性", "https://openai.com/index/building-scientific-understanding-with-academic-communities/"]
+    ["2026-10-26", "human-ai-collaboration", true, "OpenAI发布三份重量级成果，包括局部平滑猜想的全维证明，证伪指数时间假设，证明杨–米尔斯理论与量子色动力学的数学存在性", "https://openai.com/index/building-scientific-understanding-with-academic-communities/"],
+    ["2026-10-26", "symbolic-computation", true, "有限单群分类完成形式化", "https://axiommath.ai/research/the-enormous-theorem-formalized/"],
+    ["2026-11-04", "symbolic-computation", true, "Stacks Project完成形式化", "https://axiommath.ai/research/the-stacks-project-formalized/"],
+    ["2026-11-20", "human-ai-collaboration", true, "Alpöge与Claude公布黎曼猜想证明", "https://alpo.ge/remark.pdf"],
+    ["2026-11-20", "human-ai-collaboration", true, "无外力Navier–Stokes方程爆破解", "https://github.com/tristanbuckmaster/navier-stokes/"],
+    ["2026-11-21", "symbolic-computation", true, "Lean社区确认黎曼猜想证明", "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"],
+    ["2026-11-23", "human-ai-collaboration", true, "VP≠VNP", "https://www.quantamagazine.org/updates/transformation/"],
+    ["2026-11-24", "human-ai-collaboration", true, "矩阵乘法指数、强多项式线性规划等成果", "https://github.com/openai/math/blob/main/history.md#november-24-2026"],
+    ["2026-12-02", "human-ai-collaboration", true, "不变子空间猜想反例", "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"],
+    ["2026-12-04", "human-ai-collaboration", true, "四维光滑Poincaré猜想反例", "https://github.com/openai/math/blob/main/lean/docs/381.md"],
+    ["2026-12-04", "norms-and-governance", true, "克雷数学研究所发布声明", "https://www.claymath.org/news/millennium-prize-problems-update/"],
+    ["2026-12-06", "symbolic-computation", true, "匿名人士公布奇点消解形式化证明", "https://www.math.ias.edu/~bhatt/resolutions/index.html"],
+    ["2026-12-12", "human-ai-collaboration", true, "OpenAI公布涉及abc、Schanuel、扩展黎曼猜想的12篇手稿", "https://github.com/openai/math/blob/main/history.md#december-12-2026"]
   ].map(function (item, index) {
     return {
       id: "event-" + String(index + 1).padStart(3, "0"),

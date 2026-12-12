@@ -154,7 +154,19 @@
       ["2026-10-22", "undercurrents", false, "A study of 153 students finds that chat-based AI improves homework scores but produces no detectable gains in exam performance; greater use is also associated with lower exam scores.", "https://arxiv.org/abs/2610.31481"],
       ["2026-10-24", "norms-and-governance", false, "The mathematics community establishes oai-math-revised to jointly review and revise OpenAI's mathematical manuscripts", "https://terrytao.wordpress.com/2026/10/24/oai-math-revised-a-community-hub-for-revising-openais-math-write-ups/"],
       ["2026-10-25", "norms-and-governance", true, "AGMAI opposes AI companies preselecting mathematicians to interpret AI-generated results", "https://agmai.org/"],
-      ["2026-10-26", "human-ai-collaboration", true, "OpenAI releases three major results: an all-dimensional proof of the local smoothing conjecture, a refutation of the Exponential Time Hypothesis, and proofs of the mathematical existence of Yang–Mills theory and quantum chromodynamics", "https://openai.com/index/building-scientific-understanding-with-academic-communities/"]
+      ["2026-10-26", "human-ai-collaboration", true, "OpenAI releases three major results: an all-dimensional proof of the local smoothing conjecture, a refutation of the Exponential Time Hypothesis, and proofs of the mathematical existence of Yang–Mills theory and quantum chromodynamics", "https://openai.com/index/building-scientific-understanding-with-academic-communities/"],
+      ["2026-10-26", "symbolic-computation", true, "The classification of finite simple groups is formalized", "https://axiommath.ai/research/the-enormous-theorem-formalized/"],
+      ["2026-11-04", "symbolic-computation", true, "The Stacks Project is formalized in Lean", "https://axiommath.ai/research/the-stacks-project-formalized/"],
+      ["2026-11-20", "human-ai-collaboration", true, "Alpöge and Claude present a proof of the Riemann hypothesis", "https://alpo.ge/remark.pdf"],
+      ["2026-11-20", "human-ai-collaboration", true, "A blow-up solution for the unforced Navier–Stokes equations", "https://github.com/tristanbuckmaster/navier-stokes/"],
+      ["2026-11-21", "symbolic-computation", true, "The Lean community verifies the proof of the Riemann hypothesis", "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"],
+      ["2026-11-23", "human-ai-collaboration", true, "VP ≠ VNP", "https://www.quantamagazine.org/updates/transformation/"],
+      ["2026-11-24", "human-ai-collaboration", true, "Results on the matrix multiplication exponent and strongly polynomial linear programming", "https://github.com/openai/math/blob/main/history.md#november-24-2026"],
+      ["2026-12-02", "human-ai-collaboration", true, "A counterexample to the invariant subspace conjecture", "https://github.com/anthropics/formal-math/tree/main/isp-hilbert-spaces"],
+      ["2026-12-04", "human-ai-collaboration", true, "A counterexample to the smooth four-dimensional Poincaré conjecture", "https://github.com/openai/math/blob/main/lean/docs/381.md"],
+      ["2026-12-04", "norms-and-governance", true, "The Clay Mathematics Institute issues a statement on the Millennium Prize Problems", "https://www.claymath.org/news/millennium-prize-problems-update/"],
+      ["2026-12-06", "symbolic-computation", true, "An anonymous contributor shares a formal proof of resolution of singularities", "https://www.math.ias.edu/~bhatt/resolutions/index.html"],
+      ["2026-12-12", "human-ai-collaboration", true, "OpenAI releases 12 manuscripts on the abc conjecture, Schanuel’s conjecture and the extended Riemann hypothesis", "https://github.com/openai/math/blob/main/history.md#december-12-2026"]
     ].map(function (item, index) {
       return {
         id: "event-" + String(index + 1).padStart(3, "0"),
